@@ -1,4 +1,4 @@
-# 🚚 Logistics Dashboard | Transportation & Logistics Analytics
+# 🚚 Logistics Dashboard | Transportation & Logistics Analytics - Projeto Python
 
 Dashboard interativo de **Business Intelligence para análise de operações de transporte e logística**, desenvolvido com Python, Streamlit, Plotly e SQLAlchemy, integrado a um banco de dados PostgreSQL hospedado no Supabase.
 
