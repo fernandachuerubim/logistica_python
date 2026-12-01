@@ -8,10 +8,8 @@ O projeto tem como objetivo transformar dados operacionais em informações estr
 
 ## 📊 Dashboard
 
-O dashboard oferece uma visão gerencial das operações logísticas, reunindo indicadores e visualizações interativas para facilitar a análise de desempenho e apoiar a tomada de decisões.
-
-<!-- Adicione aqui uma imagem do dashboard -->
-<!-- ![Logistics Dashboard](images/dashboard.png) -->
+O dashboard oferece uma visão gerencial das operações logísticas, reunindo indicadores e visualizações interativas para facilitar a análise de desempenho e apoiar a tomada de decisões neste link no streamlit:
+https://fc-logisticapython.streamlit.app/
 
 ## 🎯 Objetivos do Projeto
 
